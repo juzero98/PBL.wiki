@@ -42,7 +42,10 @@ parse server는 오픈소스지만 호스팅방법에 따라 비용이 달라질
 
 
 
-firebase는 Android 및 iOS 앱을위한 강력한 크로스 플랫폼 API. 또한 매우 유연한 보안 API로 Javascript를 지원한다. 또한 Twitter, Facebook 및 Google을 통한 인증이 진행된다. parse server의 masterKey는 확실한 보안 메커니즘이지만 masterKey를 반드시 보호해야한다는 주의사항이 따른다. 또, https를 사용하여 연결을 해야 해커가 민감한 정보에 액세스하지 못하게 할 수 있다.
+firebase는 Android 및 iOS 앱을위한 강력한 크로스 플랫폼 API. 또한 매우 유연한 보안 API로 Javascript를 지원한다. 또한 Twitter, Facebook 및 Google을 통한 인증이 진행된다. 
+
+
+parse server의 masterKey는 확실한 보안 메커니즘이지만 masterKey를 반드시 보호해야한다는 주의사항이 따른다. 또, https를 사용하여 연결을 해야 해커가 민감한 정보에 액세스하지 못하게 할 수 있다.
 
 
 
@@ -51,7 +54,13 @@ firebase는 Android 및 iOS 앱을위한 강력한 크로스 플랫폼 API. 또�
 
 여러가지 기능을 종합한 결과 쇼핑몰 앱 개발에 firebase를 사용하는 것이 적합하다고 생각했다.
 필요한 요구사항을 기준으로 판단해보았을 때,
+
+
 비용측면에서 firebase는 쇼핑몰 앱 서비스의 규모가 커짐에 따라 과금의 부담이 있지만, 오히려 parse server의 백앤드 개발 인건비를 생각한다면 스타트업으로 시작하는 쇼핑몰에게는 firebase가 효율적일 수 있다.
-또한 안정성 문제에서 firebase는 구글에서 서비스한다는 점에서 보안과 안정성이 있다. 
+
+
+또한 안정성 문제에서 firebase는 구글에서 서비스한다는 점에서 보안과 안정성이 있다. parse server의 masterKey는 확실한 보안 메커니즘이지만 masterKey를 반드시 보호해야한다는 주의사항이 따른다. 
+
+
 마지막으로 푸시알림서비스 측면으로 보았을 때 parse server는 예약된 push는 제공하지 않는다는 점과, 클라이언트 push를 지원하지 않는다는 점에서 firebase가 적합하다고 생각했다.
  
