@@ -42,7 +42,7 @@ parse server는 오픈소스지만 호스팅방법에 따라 비용이 달라질
 
 
 
-firebase는 Android 및 iOS 앱을위한 강력한 크로스 플랫폼 API. 또한 매우 유연한 보안 API로 Javascript를 지원한다. 또한 Twitter, Facebook 및 Google을 통한 인증이 진행된다.
+firebase는 Android 및 iOS 앱을위한 강력한 크로스 플랫폼 API. 또한 매우 유연한 보안 API로 Javascript를 지원한다. 또한 Twitter, Facebook 및 Google을 통한 인증이 진행된다. parse server의 masterKey는 확실한 보안 메커니즘이지만 masterKey를 반드시 보호해야한다는 주의사항이 따른다. 또, https를 사용하여 연결을 해야 해커가 민감한 정보에 액세스하지 못하게 할 수 있다.
 
 
 
