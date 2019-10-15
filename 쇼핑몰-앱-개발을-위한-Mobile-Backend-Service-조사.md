@@ -1,4 +1,4 @@
-**## 쇼핑몰 앱 개발을 위한 Mobile Backend Service 조사**
+## 쇼핑몰 앱 개발을 위한 Mobile Backend Service 조사
 
 
 **1. 로그인(사용자 관리 기능)**
