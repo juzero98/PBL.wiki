@@ -20,7 +20,8 @@ parse server는 OS, macOS, tvOS 및 Android에 대한 기본 푸시 알림 기�
 4. 비용
 
 
-parse
+firebase는 종량제, 호스팅 저장된 크기 $0.026/GB, 데이터베이스 $5/GB
+parse는 오픈소스지만 호스팅방법에 따라 비용이 달라질 수 있음 
 
 5. 보안
 
