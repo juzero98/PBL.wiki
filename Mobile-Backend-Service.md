@@ -1,7 +1,7 @@
-## 쇼핑몰 앱 개발을 위한 Mobile Backend Service 조사
+# 쇼핑몰 앱 개발을 위한 Mobile Backend Service 조사
 
 
-# 기능별 Service 조사
+## 기능별 Service 조사
 
 **1. 로그인(사용자 관리 기능)**
 
@@ -35,7 +35,7 @@ firebase는 Android 및 iOS 앱을위한 강력한 크로스 플랫폼 API. 또�
 
 
 
-# 결론
+## 결론
 
 
 앱서비스의 규모가 커짐에 따라 비용측면에서 부담이 있지만 손쉬운 설정과 빠른 실시간 업데이트의 장점이 있다.
