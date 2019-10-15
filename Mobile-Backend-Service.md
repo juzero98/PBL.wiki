@@ -21,9 +21,10 @@ parse server는 OS, macOS, tvOS 및 Android에 대한 기본 푸시 알림 기�
 
 
 firebase는 종량제, 호스팅 저장된 크기 $0.026/GB, 데이터베이스 $5/GB
-parse는 오픈소스지만 호스팅방법에 따라 비용이 달라질 수 있음 
+parse는 오픈소스지만 호스팅방법에 따라 비용이 달라질 수 있음.
 
 5. 보안
 
 
 
+firebase는 Android 및 iOS 앱을위한 강력한 크로스 플랫폼 API. 또한 매우 유연한 보안 API로 Javascript를 지원. Twitter, Facebook 및 Google을 통한 인증이 확인.
