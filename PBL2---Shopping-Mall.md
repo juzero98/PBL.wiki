@@ -37,7 +37,6 @@
 2. Cloud Firestore
    - 데이터를 문서 컬렉션으로 저장
    - 문서 안의 하위 컬렉션을 사용하여 복잡한 계층적 데이터를 대규모로 쉽게 정리 가능
-   < Cloud Firestore 데이터 모델>
    ![image](https://user-images.githubusercontent.com/55425596/67740777-5b767000-fa5a-11e9-8960-1a4f2891b0c4.png)
 ![image](https://user-images.githubusercontent.com/55425596/67739154-d3419c00-fa54-11e9-8d21-be86249e64a1.png)
 
