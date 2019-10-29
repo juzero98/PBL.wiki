@@ -1,4 +1,4 @@
-### Firebase Database를 활용한 Shopping Mall 제작
+# Firebase Database를 활용한 Shopping Mall 제작
 
 ***
 ## 구현할 기능
