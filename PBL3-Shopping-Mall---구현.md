@@ -14,8 +14,8 @@
 ![image](https://user-images.githubusercontent.com/55425596/68669444-e0e73d80-058d-11ea-8830-9222d8a44d5c.png)
 ![image](https://user-images.githubusercontent.com/55425596/68669446-e3e22e00-058d-11ea-85e8-b41995e96aa8.png)
 ## 제품 검색
-![image](https://user-images.githubusercontent.com/56015798/68671925-d760d400-0593-11ea-9021-ed7bdb0b3d0c.png)
-![image](https://user-images.githubusercontent.com/56015798/68671998-024b2800-0594-11ea-9905-40cb4dc47b59.png)
+![image](https://user-images.githubusercontent.com/56015798/68672138-55bd7600-0594-11ea-9e81-8f3495bdbbc3.png)
+![image](https://user-images.githubusercontent.com/56015798/68672063-2ad32200-0594-11ea-81e8-abe8c85a413e.png)
 
 ## 좋았던 점
 1. 데이터 관리
