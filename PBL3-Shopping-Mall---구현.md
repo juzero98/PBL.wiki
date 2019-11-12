@@ -14,9 +14,8 @@
 ![image](https://user-images.githubusercontent.com/55425596/68669444-e0e73d80-058d-11ea-8830-9222d8a44d5c.png)
 ![image](https://user-images.githubusercontent.com/55425596/68669446-e3e22e00-058d-11ea-85e8-b41995e96aa8.png)
 ## 제품 검색
-
-![image](https://user-images.githubusercontent.com/56015798/68672487-0fb4e200-0595-11ea-9fa5-42a1ddc1c75e.png)
-![image](https://user-images.githubusercontent.com/56015798/68672326-b187ff00-0594-11ea-81b9-dca2f4fd2422.png)
+![image](https://user-images.githubusercontent.com/56015798/68672632-5c002200-0595-11ea-8fff-2f44c6e4c1fc.png)
+![image](https://user-images.githubusercontent.com/56015798/68672588-47238e80-0595-11ea-9739-e07f9fe97a87.png)
 ## 좋았던 점
 1. 데이터 관리
 - 데이터를 실시간으로 추가하거나 변경할 수 있고, 쉽게 데이터 정보를 받아올 수 있었다.
