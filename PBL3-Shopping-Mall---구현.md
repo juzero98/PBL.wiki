@@ -8,16 +8,21 @@
 3) 제품 검색
 
 ## 카테고리 별 제품 나열
+- TabLayout을 사용하여 카테고리 구현
+- Activity에 카테고리별 Fragment를 추가
+- Cloud Firestore에서 쿼리문을 사용하여 해당 카테고리에 속하는 제품들의 상세정보(이미지, 제품명, 가격)를 불러옴
 ![image](https://user-images.githubusercontent.com/55425596/68669420-cc0aaa00-058d-11ea-8a35-0901dda13119.png)
 ![image](https://user-images.githubusercontent.com/55425596/68669427-d2992180-058d-11ea-8aca-52da01022c18.png)
 ![움짤1](https://user-images.githubusercontent.com/55425596/68673303-c1084780-0596-11ea-8498-78681a4ea62c.gif)
 
 ## 목록에서 선택한 제품 상세정보
+- Cloud Firestore에서 쿼리문을 사용하여 선택된 제품의 상세정보(이미지, 제품명, 가격, 카테고리, 원산지)를 불러옴
 ![image](https://user-images.githubusercontent.com/55425596/68669444-e0e73d80-058d-11ea-8830-9222d8a44d5c.png)
 ![image](https://user-images.githubusercontent.com/55425596/68669446-e3e22e00-058d-11ea-85e8-b41995e96aa8.png)
 ![움짤3](https://user-images.githubusercontent.com/55425596/68673305-c1a0de00-0596-11ea-8827-5a9de6704ea5.gif)
 
 ## 제품 검색
+- Cloud Firestore에서 쿼리문을 사용하여 검색창에 입력된 제품의 상세정보(이미지, 제품명, 가격)를 불러옴
 ![image](https://user-images.githubusercontent.com/56015798/68672632-5c002200-0595-11ea-8fff-2f44c6e4c1fc.png)
 ![image](https://user-images.githubusercontent.com/56015798/68672588-47238e80-0595-11ea-9739-e07f9fe97a87.png)
 ![움짤2](https://user-images.githubusercontent.com/55425596/68673301-c1084780-0596-11ea-9e64-da3cbd9dba20.gif)
