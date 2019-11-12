@@ -10,7 +10,7 @@
 ## 카테고리 별 제품 나열
 ![image](https://user-images.githubusercontent.com/55425596/68669420-cc0aaa00-058d-11ea-8a35-0901dda13119.png)
 ![image](https://user-images.githubusercontent.com/55425596/68669427-d2992180-058d-11ea-8aca-52da01022c18.png)
-![움짤2](https://user-images.githubusercontent.com/55425596/68673301-c1084780-0596-11ea-9e64-da3cbd9dba20.gif)
+![움짤1](https://user-images.githubusercontent.com/55425596/68673303-c1084780-0596-11ea-8498-78681a4ea62c.gif)
 
 ## 목록에서 선택한 제품 상세정보
 ![image](https://user-images.githubusercontent.com/55425596/68669444-e0e73d80-058d-11ea-8830-9222d8a44d5c.png)
@@ -20,8 +20,7 @@
 ## 제품 검색
 ![image](https://user-images.githubusercontent.com/56015798/68672632-5c002200-0595-11ea-8fff-2f44c6e4c1fc.png)
 ![image](https://user-images.githubusercontent.com/56015798/68672588-47238e80-0595-11ea-9739-e07f9fe97a87.png)
-![움짤1](https://user-images.githubusercontent.com/55425596/68673303-c1084780-0596-11ea-8498-78681a4ea62c.gif)
-
+![움짤2](https://user-images.githubusercontent.com/55425596/68673301-c1084780-0596-11ea-9e64-da3cbd9dba20.gif)
 
 ## 좋았던 점
 1. 데이터 관리
