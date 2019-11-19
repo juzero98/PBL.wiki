@@ -136,7 +136,10 @@
 - 플랫폼 간 UX(사용자가 제품이나 서비스의 UI를 마주할 때 익숙하게 사용할 수 있도록 하는 요소) architecture의 큰 차이 - 가장 큰 문제될 수 있음
 
 ## 결론
-![image](https://user-images.githubusercontent.com/56016350/69117745-1af79880-0ad4-11ea-8abb-7798df434566.png)
+![image](https://user-images.githubusercontent.com/56016350/69118187-d3720c00-0ad5-11ea-9969-d102442650b6.png)
+
+▶ 2018.07 - 2019.07 동안 나타난 Google Trend Chart로써, Flutter가 높은 상승세를 보이고 있음
+
 
 성능이 좋고 프론트앤드 개발에 주된 언어로 ui에 관한 코드는 어렵지않음(자바를 공부한 사람이라면 쉽게 구현할 수 있는 수준)
 
