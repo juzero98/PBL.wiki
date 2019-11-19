@@ -1,8 +1,8 @@
 # Cross Platform을 텀프로젝트의 개발도구로 사용하기
 
 ## 텀 프로젝트
-- 학식당 어플리케이션
-- 구현할 기능
+▶ 학식당 어플리케이션
+▶ 구현할 기능
 
     학식 메뉴 한눈에 확인 가능
 
@@ -28,5 +28,31 @@
 
 ▶	네이티브 앱의 탈을 쓴 웹 앱이라고 생각 가능
 
-![image](https://user-images.githubusercontent.com/56016350/69116634-6314bc00-0ad0-11ea-9148-0aecf59656f2.png)
+![image](https://user-images.githubusercontent.com/56016350/69116846-15e51a00-0ad1-11ea-857b-825f8cf7ae2c.png)
+
+
+## Flutter
+### 장점
+
+### 단점
+
+### 구조
+![image](https://user-images.githubusercontent.com/56016350/69116954-81c78280-0ad1-11ea-8d09-a2d06b939896.png)
+
+
+## React Native
+### 장점
+
+### 단점
+
+### 구조
+![image](https://user-images.githubusercontent.com/56016350/69116970-8ab85400-0ad1-11ea-8474-0ece1c62f853.png)
+
+
+## Xamarin
+### 장점
+
+### 단점
+
+### 구조
 
