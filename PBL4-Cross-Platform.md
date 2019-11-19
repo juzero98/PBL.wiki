@@ -69,7 +69,7 @@
 
 - 개발에 대한 정보 부족
 
-- Codementor의 Worst Programming Languages to Learn in 2018 Rankings에서 1위를 차지하며 평가가 좋지 않음을 보여줌
+- 구글에서 개발한 Dart언어가 Codementor의 Worst Programming Languages to Learn in 2018 Rankings에서 1위를 차지하며 평가가 좋지 않음을 보여줌
 
 ▶ 구조
 
@@ -77,6 +77,14 @@
 
 
 ## React Native
+▶ 정의
+
+    리액트의 접근방법을 모바일로 확장한 Facebook의 오픈소스 프로젝트임
+
+    javascript로 코딩한 React의 컴포넌트는 React Native 플랫폼을 거쳐 IOS, Android Native 코드로 각각 변환
+
+    페이스북에 의해 만들어진 자바스크립트 라이브러리
+
 ▶ 장점
 
 - 많은 플러그인 제공 (플랫폼 별 언어를 몰라도 JAVASCRIPT만 알아도 앱 만들 수 있음)
@@ -110,6 +118,12 @@
 
 
 ## Xamarin
+▶ 정의
+
+    C#과 .NET Framework를 리눅스에서도 쓸 수 있게 해주는 Mono 프로젝트에서 시작된 프레임워크
+
+    안드로이드와 iOS의 모든 API가 준비되어 있기 때문에 네이티브 앱 개발이 가능
+
 ▶ 장점
 - .net 프레임워크와 C# 이용 => 96% 소스코드 재사용
 
@@ -140,8 +154,10 @@
 
 ▶ 2018.07 - 2019.07 동안 나타난 Google Trend Chart로써, Flutter가 높은 상승세를 보이고 있음
 
+Flutter는 생소한 Dart 언어를 사용하지만
 
-성능이 좋고 프론트앤드 개발에 주된 언어로 ui에 관한 코드는 어렵지않음(자바를 공부한 사람이라면 쉽게 구현할 수 있는 수준)
+같은 구글 계열이기 때문에 앱에 Firebase를 추가하는 법이 잘 나와있으며,
+성능이 좋고 프론트앤드 개발에 주된 언어로 UI에 관한 코드는 어렵지않음 (자바를 공부한 사람이라면 쉽게 구현할 수 있는 수준)
 
-그래서 우리의 관점을 기준으로 비교해 보았을 때 flutter가 가장 적합하다고 판단
+그래서 우리의 관점을 기준으로 비교해 보았을 때 Flutter가 가장 적합하다고 판단
 
