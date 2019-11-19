@@ -154,10 +154,10 @@
 
 ▶ 2018.07 - 2019.07 동안 나타난 Google Trend Chart로써, Flutter가 높은 상승세를 보이고 있음
 
-Flutter는 생소한 Dart 언어를 사용하지만
+Flutter는 생소한 Dart 언어를 사용하지만 UI에 관한 코드는 자바를 공부한 사람이라면 쉽게 구현할 수 있는 수준으로 어렵지 않음
 
-같은 구글 계열이기 때문에 앱에 Firebase를 추가하는 법이 잘 나와있으며,
-성능이 좋고 프론트앤드 개발에 주된 언어로 UI에 관한 코드는 어렵지않음 (자바를 공부한 사람이라면 쉽게 구현할 수 있는 수준)
+텀프로젝트에 사용되는 Firebase를 개발한 구글에서 제공하는 프레임워크이기 때문에, Flutter 앱에 Firebase를 추가하는 법이 문서로 자세히 나와있어 편함
+▶ https://firebase.google.com/docs/flutter/setup?hl=ko
 
 그래서 우리의 관점을 기준으로 비교해 보았을 때 Flutter가 가장 적합하다고 판단
 
