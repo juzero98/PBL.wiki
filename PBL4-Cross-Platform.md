@@ -160,5 +160,7 @@ Flutter는 생소한 Dart 언어를 사용하지만 UI에 관한 코드는 자�
 
 https://firebase.google.com/docs/flutter/setup?hl=ko
 
+Flutter에 내장된 Material 디자인 위젯, Cupertino 위젯, 풍부한 모션 API, 부드럽고 자연스러운 스크롤, 플랫폼 인식 기능 등을 쉽게 사용할 수 있어 텀프로젝트의 UI를 표현력 있고 유연하게 구현할 수 있음
+
 그래서 우리의 관점을 기준으로 비교해 보았을 때 Flutter가 가장 적합하다고 판단
 
