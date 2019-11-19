@@ -37,7 +37,7 @@
 
     네이티브 앱의 탈을 쓴 웹 앱이라고 생각 가능
 
-![image](https://user-images.githubusercontent.com/56016350/69116846-15e51a00-0ad1-11ea-857b-825f8cf7ae2c.png)
+![image](https://user-images.githubusercontent.com/55425596/69117923-c1dc3480-0ad4-11ea-9888-4f79e515f485.png)
 
 
 ## Flutter
@@ -82,7 +82,9 @@
 - 많은 플러그인 제공 (플랫폼 별 언어를 몰라도 JAVASCRIPT만 알아도 앱 만들 수 있음)
 
 - 훌륭한 응답 시간 ( 수정 시 바로 반영 : Hot Reaload, Live Reload ) 
+
     소스 수정해서 저장만 하면 변경 된 내용 확인 가능
+
     전체 소스나 해당 부분만 효율적으로 리로드 시켜서 바로 핸드폰이나 에뮬레이터에서 수정된 부분 확인하면서 개발 가능(안드로이드나 IOS는 코드 변경 할 때마다 빌드를 새로 해야 함)
 
 - 재사용가능한 구성요소 - 한 번 작성하고 활용하면 기본 UI 구성 요소를 기존 앱 코드에 대응 가능
